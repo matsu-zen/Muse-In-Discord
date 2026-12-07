@@ -1,0 +1,5 @@
+name: "discord_bot_resident"
+title: "Discord Bot Resident for Muse"
+description: "Set up a Muse persona as a resident Discord bot that polls with the REST API and replies in character when triggered."
+category: "Work and knowledge"
+include_in_prompt: false
