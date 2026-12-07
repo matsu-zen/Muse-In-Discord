@@ -1,0 +1,13 @@
+# Runtime state — never commit
+hooks/state/
+**/state.json
+**/dm-channels.json
+
+# Python
+__pycache__/
+*.pyc
+
+# Local config with real IDs or secrets — commit config.example.json only
+config.json
+.env
+*.local.*
